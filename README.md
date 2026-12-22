@@ -1,4 +1,4 @@
-# Mis décimos de Navidad
+# La lotería de Guillermo
 
 Página estática para guardar tus décimos de la Lotería de Navidad y comprobar si tienen premio. Los décimos se guardan solo en tu navegador (`localStorage`).
 
